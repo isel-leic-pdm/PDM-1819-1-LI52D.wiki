@@ -30,3 +30,23 @@
   - Solução elementar, usando técnicas de principiante (PG level) [expressions_1.0.0](https://github.com/isel-leic-pdm/PDM-1819-1-LI52D/releases/tag/expressions_1.0.0)
   - Solução OO, usando as técnicas OO elementares [expressions_1.1.0](https://github.com/isel-leic-pdm/PDM-1819-1-LI52D/releases/tag/expressions_1.1.0)
   - Solução com abordagem funcional [expressions_2.0.0](https://github.com/isel-leic-pdm/PDM-1819-1-LI52D/releases/tag/expressions_2.0.0)
+
+## Aula de 01/10/2018
+- Desenvolvimento de aplicações em Android: Introdução
+- Inversion of Control: consequências
+- Componente Activity: introdução
+    - Ciclo de vida
+        - `onCreate`
+    - Preservação de estado de apresentação
+        - `onSaveInstanceState`
+        - `onRestoreInstanceState`
+
+## Aula de 01/10/2018
+- Desenvolvimento de aplicações em Android: Introdução
+- Inversion of Control: consequências
+- Componente Activity: introdução
+    - Ciclo de vida
+        - `onCreate`
+    - Preservação de estado de apresentação
+        - `onSaveInstanceState`
+        - `onRestoreInstanceState`
