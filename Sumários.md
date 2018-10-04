@@ -41,12 +41,10 @@
         - `onSaveInstanceState`
         - `onRestoreInstanceState`
 
-## Aula de 01/10/2018
-- Desenvolvimento de aplicações em Android: Introdução
-- Inversion of Control: consequências
-- Componente Activity: introdução
-    - Ciclo de vida
-        - `onCreate`
-    - Preservação de estado de apresentação
-        - `onSaveInstanceState`
-        - `onRestoreInstanceState`
+## Aula de 04/10/2018
+- Aula prática para iniciação ao desenvolvimento de aplicações em Android
+- Especificação de recursos (_resources_) da aplicação:
+    - Em função da língua
+    - Em função da orientação do dispositivo
+    - [Documentação](https://developer.android.com/guide/topics/resources/providing-resources)
+- Utilização de `ConstraintLayout` para definição da UI ([documentação](https://developer.android.com/training/constraint-layout/))
