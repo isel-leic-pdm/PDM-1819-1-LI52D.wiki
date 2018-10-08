@@ -48,3 +48,27 @@
     - Em função da orientação do dispositivo
     - [Documentação](https://developer.android.com/guide/topics/resources/providing-resources)
 - Utilização de `ConstraintLayout` para definição da UI ([documentação](https://developer.android.com/training/constraint-layout/))
+
+## Aula de 08/10/2018
+- Componente Activity: continuação
+- Manutenção de estado de apresentação durante reconfigurações
+    - Salvando-o através de `onSaveInstanceState`
+        - Contrato a suportar pelos dados a salvar: `Parcelable`
+        - [Documentação](https://developer.android.com/reference/android/os/Parcelable)
+    - Retendo-o usando `ViewModel`
+        - [Documentação](https://developer.android.com/topic/libraries/architecture/viewmodel)
+- Navegação entre activities: introdução
+    - _User task_ e _back-stack_
+    - Intents: implícitos e explícitos ([documentação](https://developer.android.com/guide/components/intents-filters))
+    - `startActivity`, `startActivityForResult` e `onActivityResult`
+- Kotlin: continuação
+    - [Data classes](https://kotlinlang.org/docs/reference/data-classes.html)
+    - [Redefinição de operadores](https://kotlinlang.org/docs/reference/operator-overloading.html)
+    - [Métodos de extensão](https://kotlinlang.org/docs/reference/extensions.html)
+    - [Expressões objecto e declarações](https://kotlinlang.org/docs/reference/object-declarations.html)
+  
+Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generics.html) e [funções _inline_](https://kotlinlang.org/docs/reference/inline-functions.html)   
+  
+## Aula de 11/10/2018
+- Aula prática para consolidação dos temas tratados
+- Guião da aula prática (TO DO)
