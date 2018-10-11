@@ -77,6 +77,6 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
             - `onStart`, `onResume`, `onPause`, `onStop`, `onCreate` e `onDestroy`
     - Intents implícitos e explícitos
 - Documentação:
-    - [_Introductio to Activities_](https://developer.android.com/guide/components/activities/intro-activities)
+    - [_Introduction to Activities_](https://developer.android.com/guide/components/activities/intro-activities)
     - [_The activity lifecycle_](https://developer.android.com/guide/components/activities/activity-lifecycle)
     - [_Tasks and back stack_](https://developer.android.com/guide/components/activities/tasks-and-back-stack)
