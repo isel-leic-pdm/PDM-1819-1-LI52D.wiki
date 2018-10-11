@@ -70,5 +70,13 @@
 Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generics.html) e [funções _inline_](https://kotlinlang.org/docs/reference/inline-functions.html)   
   
 ## Aula de 11/10/2018
-- Aula prática para consolidação dos temas tratados
-- Guião da aula prática (TO DO)
+- Aula prática para consolidação dos temas:
+    - Navegação entre activities
+        - _User tasks_ e _back stack_
+        - Ciclo de vida de `Activity`
+            - `onStart`, `onResume`, `onPause`, `onStop`, `onCreate` e `onDestroy`
+    - Intents implícitos e explícitos
+- Documentação:
+    - [_Introductio to Activities_](https://developer.android.com/guide/components/activities/intro-activities)
+    - [_The activity lifecycle_](https://developer.android.com/guide/components/activities/activity-lifecycle)
+    - [_Tasks and back stack_](https://developer.android.com/guide/components/activities/tasks-and-back-stack)
