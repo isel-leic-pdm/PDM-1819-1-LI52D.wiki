@@ -80,3 +80,19 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - [_Introduction to Activities_](https://developer.android.com/guide/components/activities/intro-activities)
     - [_The activity lifecycle_](https://developer.android.com/guide/components/activities/activity-lifecycle)
     - [_Tasks and back stack_](https://developer.android.com/guide/components/activities/tasks-and-back-stack)
+
+## Aula de 15/10/2018
+- Modelo de _threading_ Android:
+    - Motivação
+    - Consequências
+    - [_Processes and threads_](https://developer.android.com/guide/components/processes-and-threads#Threads)
+- _Framework_ `AsyncTask`
+    - Garantias e limitações
+    - [Documentção de referência](https://developer.android.com/reference/android/os/AsyncTask)
+
+## Aula de 18/10/2018 (previsão)
+- Aula prática para consolidação dos temas: 
+    - A biblioteca Volley
+        - Interface síncrona e assíncrona
+    - Operações assíncronas na presença de reconfigurações
+
