@@ -90,7 +90,7 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - Garantias e limitações
     - [Documentção de referência](https://developer.android.com/reference/android/os/AsyncTask)
 
-## Aula de 18/10/2018 (previsão)
+## Aula de 18/10/2018
 - Aula prática para consolidação dos temas:
     - Modelo de _threading_ Android
     - A biblioteca [Volley](https://developer.android.com/training/volley/)
