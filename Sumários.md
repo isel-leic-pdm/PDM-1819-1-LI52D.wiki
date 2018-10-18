@@ -91,8 +91,14 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - [Documentção de referência](https://developer.android.com/reference/android/os/AsyncTask)
 
 ## Aula de 18/10/2018 (previsão)
-- Aula prática para consolidação dos temas: 
+- Aula prática para consolidação dos temas:
+    - Modelo de _threading_ Android
     - A biblioteca Volley
         - Interface síncrona e assíncrona
     - Operações assíncronas na presença de reconfigurações
-
+    - Exercício 1: Tendo como base o exemplo apresentado na aula (`HelloThreadingModel`) criar uma solução para o problema da conclusão da operação assíncrona após a existência de reconfiguração
+    - Exercício 2: Para familiarização com a framework Volley, implementar uma aplicação Android composta por uma Activity com um botão     que, quando premido, apresenta a informação obtida a partir de endpoint HTTP remoto. Considere os seguintes endpoints:
+        - https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
+        - Tendo como base o exemplo apresentado na aula (`HelloThreadingModel`) criar uma solução para o problema da conclusão da operação assíncrona após a existência de reconfiguração
+    - Documentação:
+        - [Volley](https://developer.android.com/training/volley/)
