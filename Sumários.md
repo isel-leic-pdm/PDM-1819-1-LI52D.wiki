@@ -88,7 +88,7 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - [_Processes and threads_](https://developer.android.com/guide/components/processes-and-threads#Threads)
 - _Framework_ `AsyncTask`
     - Garantias e limitações
-    - [Documentção de referência](https://developer.android.com/reference/android/os/AsyncTask)
+    - [Documentação de referência](https://developer.android.com/reference/android/os/AsyncTask)
 
 ## Aula de 18/10/2018
 - Aula prática para consolidação dos temas:
@@ -102,3 +102,14 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
         - https://currencylayer.com/
     - Documentação adicional:
         - [XML Parsing](https://developer.android.com/training/basics/network-ops/xml)
+
+## Aula de 22/10/2018 (previsão)
+- Operações assíncronas na presença de reconfigurações, revisitadas
+- LiveData
+    - Motivação
+    - Consequências
+    - [Documentação](https://developer.android.com/topic/libraries/architecture/livedata)
+    - [HelloLiveData demo](https://github.com/isel-leic-pdm/PDM-1819-1-LI52D/releases/tag/hello_live_data_1.0.0)
+- A framework [Volley](https://developer.android.com/training/volley/)
+    - Desseriação de JSON usando Jackson
+    - [Currency Layer App Demo (parte 1)]()
