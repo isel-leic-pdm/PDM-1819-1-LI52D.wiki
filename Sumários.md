@@ -110,6 +110,11 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - Consequências
     - [Documentação](https://developer.android.com/topic/libraries/architecture/livedata)
     - [HelloLiveData demo](https://github.com/isel-leic-pdm/PDM-1819-1-LI52D/releases/tag/hello_live_data_1.0.0)
+- Permissões em Android: Introdução
+    - [Documentação](https://developer.android.com/guide/topics/permissions/overview)
 - A framework [Volley](https://developer.android.com/training/volley/)
     - Desseriação de JSON usando Jackson
-    - [Currency Layer App Demo (parte 1)]()
+- Uso de Recycler View para apresentação de listas
+    - [Documentação](https://developer.android.com/guide/topics/ui/layout/recyclerview)
+- Apresentação dos conceitos tratados no âmbito de uma aplicação de demonstração
+    - [Currency App Demo](https://github.com/isel-leic-pdm/PDM-1819-1-LI52D/releases/tag/currency_app_demo_1.0.0)
