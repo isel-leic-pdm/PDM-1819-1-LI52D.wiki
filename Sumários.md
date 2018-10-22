@@ -103,7 +103,7 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - Documentação adicional:
         - [XML Parsing](https://developer.android.com/training/basics/network-ops/xml)
 
-## Aula de 22/10/2018 (previsão)
+## Aula de 22/10/2018
 - Operações assíncronas na presença de reconfigurações, revisitadas
 - LiveData
     - Motivação
