@@ -118,3 +118,15 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - [Documentação](https://developer.android.com/guide/topics/ui/layout/recyclerview)
 - Apresentação dos conceitos tratados no âmbito de uma aplicação de demonstração
     - [Currency App Demo](https://github.com/isel-leic-pdm/PDM-1819-1-LI52D/releases/tag/currency_app_demo_1.0.0)
+
+## Aula de 29/10/2018
+- Considerações acerca do desenho de software
+- Princípios [SOLID](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod)
+- Alguns padrões de desenho usados na concepção da UI
+    - [Movel-View-Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+    - [Presentation Model](https://martinfowler.com/eaaDev/PresentationModel.html)
+    - [Model-View-ViewModel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
+- Armazenamento de dados de preferências do utilizador em Android
+    - Motivação
+    - Framework SharedPreferences
+    - [Documentação](https://developer.android.com/training/data-storage/shared-preferences)
