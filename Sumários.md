@@ -130,3 +130,19 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - Motivação
     - Framework SharedPreferences
     - [Documentação](https://developer.android.com/training/data-storage/shared-preferences)
+
+## Aula de 05/11/2018
+- Gestão de recursos comuptacionais em Android
+    - Importância relativa dos processos hospedeiros
+    - [Documentação](https://developer.android.com/guide/components/activities/process-lifecycle)
+- Tipos de componentes Android:
+    - `Activity`, `Service` e `Broadcast Receiver`
+        - Motivação 
+        - Perspectiva histórica
+        - Modelo de programação resultante
+    - O modelo de programação Android pós API Level 26 (Android 8.0+)
+        - Motivação
+        - [Documentação](https://developer.android.com/about/versions/oreo/background)
+
+## Aula de 08/11/2018
+- Aula prática para realização do trabalho
