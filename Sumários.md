@@ -132,7 +132,7 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - [Documentação](https://developer.android.com/training/data-storage/shared-preferences)
 
 ## Aula de 05/11/2018
-- Gestão de recursos comuptacionais em Android
+- Gestão de recursos computacionais em Android
     - Importância relativa dos processos hospedeiros
     - [Documentação](https://developer.android.com/guide/components/activities/process-lifecycle)
 - Tipos de componentes Android:
@@ -145,4 +145,10 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
         - [Documentação](https://developer.android.com/about/versions/oreo/background)
 
 ## Aula de 08/11/2018
+- Aula prática para realização do trabalho
+
+## Aula de 12/11/2018
+- ViewModel e LiveData, revisitados
+
+## Aula de 15/11/2018
 - Aula prática para realização do trabalho
