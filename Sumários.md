@@ -152,3 +152,33 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
 
 ## Aula de 15/11/2018
 - Aula prática para realização do trabalho
+
+## Aula de 19/11/2018
+- Componentes Android: [Broadcast Receiver](https://developer.android.com/guide/components/broadcasts)
+    - Motivação
+    - Ciclo de vida
+    - Modelo de threading
+    - Tipos de registo:
+        - Declarativo
+        - Programático
+- Considerações acerca do desenho de software
+    - Arquitectura de aplicações Android
+    - [Guia Oficial](https://developer.android.com/jetpack/docs/guide)
+- Padrões de desenho a considerar:
+    - [Data Transfer Object (DTO)](https://martinfowler.com/eaaCatalog/dataTransferObject.html)
+    - [Domain Model](https://martinfowler.com/eaaCatalog/domainModel.html)
+    - [Repository](https://martinfowler.com/eaaCatalog/repository.html)
+    - Aplicabilidade na aplicação CurrenciesApp desenvolvida nas aulas
+
+## Aula de 22/11/2018
+- Armazenamento persistente de dados em Android
+    - Ferramenta de ORM (Object-Relational Mapping): [Room](https://developer.android.com/training/data-storage/room/)
+    - Aplicabilidade na aplicação CurrenciesApp (i.e. CurrencyWRoom) desenvolvida nas aulas
+- Agendamento de trabalho a ser executado em background (i.e. _non user facing_)
+    - A API `WorkManager`:
+        - Motivação
+        - Modelo de programação 
+        - Modelo de threading
+    - [Documentação](https://developer.android.com/topic/libraries/architecture/workmanager/)
+    - Aplicabilidade na aplicação CurrenciesApp (i.e. CurrencyFullApp) desenvolvida nas aulas
+
