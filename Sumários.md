@@ -182,3 +182,16 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
     - [Documentação](https://developer.android.com/topic/libraries/architecture/workmanager/)
     - Aplicabilidade na aplicação CurrenciesApp (i.e. CurrencyFullApp) desenvolvida nas aulas
 
+## Aula de 26/11/2018
+- A API `NotificationManager`
+    - Motivação
+    - Modelo de programação
+    - [Documentação](https://developer.android.com/guide/topics/ui/notifiers/notifications)
+    - Aplicabilidade no âmbito da aplicação CurrenciesApp (i.e. CurrencyFullApp) desenvolvida nas aulas
+
+## Aula de 29/11/2018
+- Aula prática para realização do trabalho
+- Apresentação do suporte Firebase para implementação da componente de instant messaging do trabalho
+- Cloud Firestore
+    - [Get started with Cloud Firestore](https://firebase.google.com/docs/firestore/quickstart)
+    - [Add Firebase to your Android Project](https://firebase.google.com/docs/android/setup)
