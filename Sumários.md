@@ -195,3 +195,9 @@ Temas fora de âmbito: [Genéricos](https://kotlinlang.org/docs/reference/generi
 - Cloud Firestore
     - [Get started with Cloud Firestore](https://firebase.google.com/docs/firestore/quickstart)
     - [Add Firebase to your Android Project](https://firebase.google.com/docs/android/setup)
+
+## Aula de 03/12/2018
+- Aula prática para realização do trabalho
+
+## Aula de 06/12/2018
+- Aula prática para realização do trabalho
